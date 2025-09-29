@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Sai Puneeth">
+        <meta name="descriptiom" content="This page contains all the things i am learning how to create as i learn HTML">
+        <title>My first web page</title>
+        <link rel="icon" href="1051277.png" type="image/x-icon">
+        <link rel="stylesheet" href="main.css" type="text/css">
+    </head>
+    <body>
+        <h1>Hello World</h1>
+        
+        <hr>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="#html">Learn html</a>
+                </li>
+                <li>
+                    <a href="#vacation">Planning a vacation</a>
+                </li>
+            </ul>
+        </nav>
+        <hr>
+        <section id="html">
+        <h2>Im ready to learn html</h2>
+        <p>This is my first web page</p>
+        <img src="1051277.png" alt="HTML5 Logo" width="200" height="200" title="I am learning HTML5">
+
+        <h3>My daily schedule</h3>
+        <p>Let me tell you how
+           <ol> 
+            <li>I learn more about web dev.</li>
+            <li>I plan out my schedule.</li>
+            <li>I use my resources from <abbr title="Morzilla Development Network"><a href="https://validator.w3.org/#validate_by_upload">MDN</a></abbr></li>
+        </ol>
+        <aside>
+            <details>
+                <summary>Guess the number of <mark>hours i work daily</mark></summary>
+                <p>I start at 8am and i write  code for 3 hours every morning</p>
+            </details>
+        </aside>
+        <br>
+        <table>
+            <caption>My Daily Schedule</caption>
+            <thead>
+            <tr>
+                <th>&nbsp;</th>
+                <th>Time</th>
+                <th>Activity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Morning</td>
+                <td>
+                    <time datetime="08:00">8am</time>- <time datetime="11:00">11am</time>
+                </td>
+                <td>
+                    Write code
+                </td>
+            </tr>
+            <tr>
+                <td>Afternoon</td>
+                <td>
+                    <time datetime="11:00">11am</time>- <time datetime="12:00">12pm</time>
+                </td>
+                <td>
+                    Eat Lunch
+                </td>
+            </tr>
+            <tr>
+                <td>Evening</td>
+                <td>
+                    <time datetime="12:00">12pm</time>- <time datetime="17:00">5pm</time>
+                </td>
+                <td>
+                    Study for other courses
+                </td>
+            </tr>
+            <tr>
+                <td>Evening</td>
+                <td rowspan="2">All other times</td>
+                <td>Free time</td>
+            </tr>
+            <tr>
+                <td>Night</td>
+                <td>Sleep</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">And that's what i do five days a week just eat sleep and recharge</td>
+            </tr>
+        </tfoot>
+        </table>
+    
+</section>
+
+        <hr>
+<section id="vacation">
+        <h2>Im also planning a vacation</h2>
+        <p>I've been working hard and <em>really need a getaway.</em></p>
+        <p>I live in <abbr title="Kansas">KS</abbr> so i want to visit a beach</p>
+
+        <h3>Place i like to visit</h3>
+        <ul>
+        <li><p>I've heard goog things about carribean.</li>
+            <figure>
+        <img src="carribean.jpg" alt="Carribean Island" width="500" height="300">
+        <figcaption>Carribean Beach Gateway</figcaption></p>
+    </figure>
+    
+        <li><p>I've jeard good things about here.</li></p>
+        </ul>
+        <address>
+            Margaritaville Island Reserve Riveria Canchunia <br>
+            Bahia Petempetch Puerto Morelos, Mexico <br>
+            Colonia Moreios, Mexico 77500
+        </address>
+        <img src="island.jpg" alt="Its 5pm somewhere" width="500" height="300">
+        <h3>Places i want to avoid</h3>
+        <dl>
+            <dt>North Pole</dt>
+            <dd>I hear this is <strong>cold</strong>!</dd>
+             <dt>South Pole</dt>
+             <dd>This is also cold</dd>
+
+             <dt>Mountain Tops</dt>
+             <dd>This is cold too</dd>
+        </dl>
+    </section>
+        <hr> 
+        <section id="contact">
+            <fieldset>
+                 <legend>Contact Me</legend>
+            <p>I'd really like to hear from you</p>
+            <form action="https://httpbin.org/get" method="get">
+                <p><label for="firstName">FirstName</label>
+                <input type="text" name="firstName" id="firstName" placeholder="surya" autocomplete="on">
+            </p>                
+                <p><label for="lastName">LastName</label>
+                <input type="text" name="lastName" id="lastName" placeholder="teja" autocomplete="on">
+            </p>
+                <p><label for="password">Password</label>
+                <input type="password" name="password" id="firstName" placeholder="your secret" autocomplete="on" required>
+            </p>
+                <p><label for="phone">Phone</label>
+                <input type="tel" name="phone" id="phone" placeholder="5555555555" autocomplete="on">
+            </p>
+            <p> <label for="decade">Favorite Decade</label>
+                <input type="number" name="decade" id="decade" min="1950" max="2020" step="10">
+             </p>
+             <p>
+                <label for="coffee">Favotite coffee</label>
+                <select name="coffee" id="coffee">
+                    <optgroup label="coffes"><option value="regular">Regular Coffee</option>
+                    <option value="iced coffee">Iced Coffee</option>
+                </optgroup>
+                   <optgroup label="espresso drinks"> <option value="latte" selected>Latte</option>
+                    <option value="cappichino">Cappiuchino</option>
+                    <option value="cortado">Cortado</option>
+                    <option value="others">Others</option>
+                </optgroup>
+            </p>
+                </select>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Send me a note</legend>
+                <label for="nessage">Your message</label>
+                <br>
+                <textarea name="message" id="message" cols="30" rows="10" placeholder="Type your message here"></textarea>
+            </fieldset>
+            <br>
+            <button type="submit">Submit</button>
+            <button type="submit" formaction="https://httpbin.org/post" formmethod="post"></button>
+            <button type="reset">Reset</button>
+            </form>
+        </section>
+        <hr>
+        &lt;&lt;&lt;&copy;<a href="about.html">Sai Puneeth</a>&gt;&gt;&gt;<br>
+        <a href="#">Back to top</a>
+    </body>
+</html>
